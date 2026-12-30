@@ -1,0 +1,11 @@
+{
+  // Tells Cloudflare what to publish: only the files in public/
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "giantyear",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

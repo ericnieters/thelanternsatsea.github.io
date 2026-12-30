@@ -1,6 +1,6 @@
 # The Lanterns at Sea, the website
 
-Plain HTML and CSS. There is nothing to build: Cloudflare Pages serves these files as they are.
+Plain HTML and CSS. There is nothing to build: Cloudflare serves these files as they are.
 
 | To change | Edit |
 |---|---|
@@ -13,8 +13,8 @@ The bar at the top and the footer are repeated in all three pages, so change the
 
 ## Where it lives
 
-Cloudflare Pages publishes the `public/` folder of the `main` branch at https://giantyear.dev, a minute or so after each push.
-Everything outside `public/` stays private. Build command: `exit 0`. Build output directory: `public`.
+Cloudflare (a Worker named `giantyear`) publishes the `public/` folder of the `main` branch at https://giantyear.dev, a minute or so after each push.
+Everything outside `public/` stays private. `wrangler.jsonc` says which folder that is. Its `name` has to match the Worker's name at Cloudflare.
 The domain is registered at NameCheap and uses Cloudflare's nameservers, so its DNS records are edited at Cloudflare.
 The file `CNAME` only holds the domain on GitHub Pages until the move is done. Delete it afterwards.
 
