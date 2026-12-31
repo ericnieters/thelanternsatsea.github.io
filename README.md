@@ -16,7 +16,6 @@ The bar at the top and the footer are repeated in all three pages, so change the
 Cloudflare (a Worker named `thelanternsatsea-github-io`) publishes the `public/` folder of the `main` branch at https://giantyear.dev, a minute or so after each push.
 Everything outside `public/` stays private. `wrangler.jsonc` says which folder that is. Its `name` has to match the Worker's name at Cloudflare.
 The domain is registered at NameCheap and uses Cloudflare's nameservers, so its DNS records are edited at Cloudflare.
-The file `CNAME` only holds the domain on GitHub Pages until the move is done. Delete it afterwards.
 
 ## Credits
 
